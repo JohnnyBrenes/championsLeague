@@ -1,9 +1,21 @@
 [
   {
+    "name": "Nicolo Tresoldi",
+    "goals": 6,
+    "assists": null,
+    "team": 851
+  },
+  {
     "name": "Kylian Mbappé",
     "goals": 6,
     "assists": 2,
     "team": 86
+  },
+  {
+    "name": "Erling Haaland",
+    "goals": 6,
+    "assists": null,
+    "team": 65
   },
   {
     "name": "Luis Suárez",
@@ -18,16 +30,10 @@
     "team": 7397
   },
   {
-    "name": "Nicolo Tresoldi",
+    "name": "Raphinha",
     "goals": 5,
     "assists": null,
-    "team": 851
-  },
-  {
-    "name": "Erling Haaland",
-    "goals": 5,
-    "assists": null,
-    "team": 65
+    "team": 81
   },
   {
     "name": "Donyell Malen",
@@ -40,12 +46,6 @@
     "goals": 4,
     "assists": null,
     "team": 4
-  },
-  {
-    "name": "Raphinha",
-    "goals": 4,
-    "assists": null,
-    "team": 81
   },
   {
     "name": "Ermedin Demirovic",
@@ -80,7 +80,7 @@
   {
     "name": "Aleksey Batrakov",
     "goals": 4,
-    "assists": null,
+    "assists": 2,
     "team": 610
   },
   {
@@ -120,6 +120,12 @@
     "team": 524
   },
   {
+    "name": "Michael Olise",
+    "goals": 3,
+    "assists": 1,
+    "team": 5
+  },
+  {
     "name": "Matheus Cunha",
     "goals": 3,
     "assists": null,
@@ -136,6 +142,18 @@
     "goals": 3,
     "assists": null,
     "team": 81
+  },
+  {
+    "name": "Peter Christiansen",
+    "goals": 3,
+    "assists": 1,
+    "team": 5720
+  },
+  {
+    "name": "Georges Mikautadze",
+    "goals": 3,
+    "assists": 2,
+    "team": 94
   },
   {
     "name": "Bradley Barcola",
@@ -230,7 +248,7 @@
   {
     "name": "Zlatko Tripić",
     "goals": 2,
-    "assists": 3,
+    "assists": 4,
     "team": 5720
   },
   {
@@ -249,12 +267,6 @@
     "name": "Alphonso Davies",
     "goals": 2,
     "assists": null,
-    "team": 5
-  },
-  {
-    "name": "Michael Olise",
-    "goals": 2,
-    "assists": 1,
     "team": 5
   },
   {
@@ -294,22 +306,22 @@
     "team": 10233
   },
   {
+    "name": "Fermín López",
+    "goals": 2,
+    "assists": 2,
+    "team": 81
+  },
+  {
     "name": "Eberechi Eze",
     "goals": 2,
     "assists": null,
     "team": 57
   },
   {
-    "name": "Peter Christiansen",
+    "name": "Gianni Stensness",
     "goals": 2,
-    "assists": 1,
+    "assists": null,
     "team": 5720
-  },
-  {
-    "name": "Georges Mikautadze",
-    "goals": 2,
-    "assists": 1,
-    "team": 94
   },
   {
     "name": "Tani Oluwaseyi",
@@ -338,7 +350,7 @@
   {
     "name": "Vitinha",
     "goals": 2,
-    "assists": 1,
+    "assists": 2,
     "team": 524
   },
   {
@@ -410,8 +422,14 @@
   {
     "name": "Carlos Forbs",
     "goals": 2,
-    "assists": 2,
+    "assists": 3,
     "team": 851
+  },
+  {
+    "name": "Lennart Karl",
+    "goals": 2,
+    "assists": 1,
+    "team": 5
   },
   {
     "name": "Kasper Jørgensen",
@@ -432,6 +450,12 @@
     "team": 613
   },
   {
+    "name": "Ridle Baku",
+    "goals": 2,
+    "assists": null,
+    "team": 721
+  },
+  {
     "name": "Viktor Gyökeres",
     "goals": 2,
     "assists": 2,
@@ -442,6 +466,42 @@
     "goals": 2,
     "assists": 1,
     "team": 5720
+  },
+  {
+    "name": "Rasmus Højlund",
+    "goals": 2,
+    "assists": null,
+    "team": 113
+  },
+  {
+    "name": "Ayoze Pérez",
+    "goals": 2,
+    "assists": 3,
+    "team": 94
+  },
+  {
+    "name": "David Jurásek",
+    "goals": 2,
+    "assists": 3,
+    "team": 930
+  },
+  {
+    "name": "Oskar Kubiak",
+    "goals": 2,
+    "assists": null,
+    "team": 930
+  },
+  {
+    "name": "Baris Yilmaz",
+    "goals": 2,
+    "assists": 1,
+    "team": 610
+  },
+  {
+    "name": "Zini",
+    "goals": 2,
+    "assists": 1,
+    "team": 1899
   },
   {
     "name": "John McGinn",
@@ -538,65 +598,5 @@
     "goals": 1,
     "assists": null,
     "team": 66
-  },
-  {
-    "name": "Lisandro Martínez",
-    "goals": 1,
-    "assists": null,
-    "team": 66
-  },
-  {
-    "name": "Andrija Maksimović",
-    "goals": 1,
-    "assists": null,
-    "team": 721
-  },
-  {
-    "name": "Maximo Perrone",
-    "goals": 1,
-    "assists": 1,
-    "team": 7397
-  },
-  {
-    "name": "Abdallah Sima",
-    "goals": 1,
-    "assists": null,
-    "team": 546
-  },
-  {
-    "name": "Florian Thauvin",
-    "goals": 1,
-    "assists": 1,
-    "team": 546
-  },
-  {
-    "name": "Kaheem Parris",
-    "goals": 1,
-    "assists": null,
-    "team": 10233
-  },
-  {
-    "name": "Romeo Vermant",
-    "goals": 1,
-    "assists": null,
-    "team": 851
-  },
-  {
-    "name": "Ange-Yoan Bonny",
-    "goals": 1,
-    "assists": null,
-    "team": 108
-  },
-  {
-    "name": "João Cancelo",
-    "goals": 1,
-    "assists": 2,
-    "team": 81
-  },
-  {
-    "name": "Fermín López",
-    "goals": 1,
-    "assists": 2,
-    "team": 81
   }
 ]
