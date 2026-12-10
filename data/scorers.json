@@ -1,15 +1,15 @@
 [
   {
+    "name": "Kylian Mbappé",
+    "goals": 8,
+    "assists": 2,
+    "team": 86
+  },
+  {
     "name": "Nicolo Tresoldi",
     "goals": 6,
     "assists": null,
     "team": 851
-  },
-  {
-    "name": "Kylian Mbappé",
-    "goals": 6,
-    "assists": 2,
-    "team": 86
   },
   {
     "name": "Erling Haaland",
@@ -30,6 +30,12 @@
     "team": 7397
   },
   {
+    "name": "Sehrou Guirassy",
+    "goals": 5,
+    "assists": null,
+    "team": 4
+  },
+  {
     "name": "Raphinha",
     "goals": 5,
     "assists": null,
@@ -40,12 +46,6 @@
     "goals": 5,
     "assists": 2,
     "team": 100
-  },
-  {
-    "name": "Sehrou Guirassy",
-    "goals": 4,
-    "assists": null,
-    "team": 4
   },
   {
     "name": "Ermedin Demirovic",
@@ -92,8 +92,14 @@
   {
     "name": "Federico Valverde",
     "goals": 3,
-    "assists": null,
+    "assists": 1,
     "team": 86
+  },
+  {
+    "name": "Ayase Ueda",
+    "goals": 3,
+    "assists": null,
+    "team": 521
   },
   {
     "name": "Karim Adeyemi",
@@ -132,9 +138,15 @@
     "team": 66
   },
   {
+    "name": "Florian Thauvin",
+    "goals": 3,
+    "assists": 3,
+    "team": 546
+  },
+  {
     "name": "Lautaro Martínez",
     "goals": 3,
-    "assists": 1,
+    "assists": 2,
     "team": 108
   },
   {
@@ -158,7 +170,7 @@
   {
     "name": "Bradley Barcola",
     "goals": 3,
-    "assists": null,
+    "assists": 1,
     "team": 64
   },
   {
@@ -180,10 +192,22 @@
     "team": 90
   },
   {
+    "name": "Mason Greenwood",
+    "goals": 3,
+    "assists": 1,
+    "team": 613
+  },
+  {
     "name": "Phil Foden",
     "goals": 3,
     "assists": 1,
     "team": 65
+  },
+  {
+    "name": "Florian Wirtz",
+    "goals": 3,
+    "assists": 1,
+    "team": 64
   },
   {
     "name": "Scott McTominay",
@@ -198,6 +222,12 @@
     "team": 7397
   },
   {
+    "name": "Jude Bellingham",
+    "goals": 3,
+    "assists": 1,
+    "team": 86
+  },
+  {
     "name": "Alexander Isak",
     "goals": 3,
     "assists": 1,
@@ -208,6 +238,12 @@
     "goals": 3,
     "assists": null,
     "team": 721
+  },
+  {
+    "name": "Viktor Gyökeres",
+    "goals": 3,
+    "assists": 2,
+    "team": 57
   },
   {
     "name": "Emiliano Buendía",
@@ -228,12 +264,6 @@
     "team": 94
   },
   {
-    "name": "Ayase Ueda",
-    "goals": 2,
-    "assists": null,
-    "team": 521
-  },
-  {
     "name": "Bartra",
     "goals": 2,
     "assists": null,
@@ -252,9 +282,15 @@
     "team": 5720
   },
   {
-    "name": "Archie Brown",
+    "name": "Martin Ødegaard",
     "goals": 2,
     "assists": 1,
+    "team": 57
+  },
+  {
+    "name": "Archie Brown",
+    "goals": 2,
+    "assists": 2,
     "team": 613
   },
   {
@@ -338,7 +374,7 @@
   {
     "name": "Robert Ljubicic",
     "goals": 2,
-    "assists": 1,
+    "assists": 2,
     "team": 2016
   },
   {
@@ -372,12 +408,6 @@
     "team": 90
   },
   {
-    "name": "Mason Greenwood",
-    "goals": 2,
-    "assists": 1,
-    "team": 613
-  },
-  {
     "name": "Stavros Pilios",
     "goals": 2,
     "assists": 1,
@@ -396,12 +426,6 @@
     "team": 78
   },
   {
-    "name": "Florian Wirtz",
-    "goals": 2,
-    "assists": 1,
-    "team": 64
-  },
-  {
     "name": "Mario Hermoso",
     "goals": 2,
     "assists": null,
@@ -416,14 +440,26 @@
   {
     "name": "Soriba Diaoune",
     "goals": 2,
-    "assists": null,
+    "assists": 1,
     "team": 521
+  },
+  {
+    "name": "Yan Diomandé",
+    "goals": 2,
+    "assists": 3,
+    "team": 86
   },
   {
     "name": "Carlos Forbs",
     "goals": 2,
     "assists": 3,
     "team": 851
+  },
+  {
+    "name": "Christoph Lang",
+    "goals": 2,
+    "assists": null,
+    "team": 2016
   },
   {
     "name": "Lennart Karl",
@@ -438,10 +474,10 @@
     "team": 2016
   },
   {
-    "name": "Jude Bellingham",
+    "name": "Samuel Adeniran",
     "goals": 2,
     "assists": 1,
-    "team": 86
+    "team": 2016
   },
   {
     "name": "Vedat Muriqi",
@@ -456,12 +492,6 @@
     "team": 721
   },
   {
-    "name": "Viktor Gyökeres",
-    "goals": 2,
-    "assists": 2,
-    "team": 57
-  },
-  {
     "name": "Erik Botheim",
     "goals": 2,
     "assists": 1,
@@ -472,6 +502,12 @@
     "goals": 2,
     "assists": null,
     "team": 113
+  },
+  {
+    "name": "Maximilian Beier",
+    "goals": 2,
+    "assists": null,
+    "team": 4
   },
   {
     "name": "Ayoze Pérez",
@@ -558,45 +594,9 @@
     "team": 7509
   },
   {
-    "name": "Martin Ødegaard",
-    "goals": 1,
-    "assists": 1,
-    "team": 57
-  },
-  {
     "name": "Geny Catamo",
     "goals": 1,
     "assists": null,
     "team": 498
-  },
-  {
-    "name": "Rodrigo Zalazar",
-    "goals": 1,
-    "assists": null,
-    "team": 498
-  },
-  {
-    "name": "Bryan Cristante",
-    "goals": 1,
-    "assists": null,
-    "team": 100
-  },
-  {
-    "name": "Sergiño Dest",
-    "goals": 1,
-    "assists": null,
-    "team": 674
-  },
-  {
-    "name": "Jamal Musiala",
-    "goals": 1,
-    "assists": null,
-    "team": 5
-  },
-  {
-    "name": "Benjamin Šeško",
-    "goals": 1,
-    "assists": null,
-    "team": 66
   }
 ]

@@ -1,6 +1,18 @@
 [
   {
     "position": 1,
+    "teamId": 86,
+    "played": 6,
+    "won": 6,
+    "drawn": 0,
+    "lost": 0,
+    "gf": 22,
+    "ga": 10,
+    "gd": 12,
+    "points": 18
+  },
+  {
+    "position": 2,
     "teamId": 81,
     "played": 6,
     "won": 5,
@@ -9,18 +21,6 @@
     "gf": 20,
     "ga": 8,
     "gd": 12,
-    "points": 15
-  },
-  {
-    "position": 2,
-    "teamId": 86,
-    "played": 5,
-    "won": 5,
-    "drawn": 0,
-    "lost": 0,
-    "gf": 18,
-    "ga": 8,
-    "gd": 10,
     "points": 15
   },
   {
@@ -38,50 +38,50 @@
   {
     "position": 4,
     "teamId": 7397,
-    "played": 5,
+    "played": 6,
     "won": 4,
-    "drawn": 0,
+    "drawn": 1,
     "lost": 1,
     "gf": 20,
     "ga": 6,
     "gd": 14,
-    "points": 12
+    "points": 13
   },
   {
     "position": 5,
-    "teamId": 64,
-    "played": 5,
-    "won": 4,
-    "drawn": 0,
-    "lost": 1,
-    "gf": 17,
-    "ga": 10,
-    "gd": 7,
-    "points": 12
-  },
-  {
-    "position": 6,
     "teamId": 90,
-    "played": 5,
+    "played": 6,
     "won": 4,
-    "drawn": 0,
+    "drawn": 1,
     "lost": 1,
     "gf": 10,
     "ga": 6,
     "gd": 4,
-    "points": 12
+    "points": 13
+  },
+  {
+    "position": 6,
+    "teamId": 4,
+    "played": 6,
+    "won": 4,
+    "drawn": 1,
+    "lost": 1,
+    "gf": 10,
+    "ga": 7,
+    "gd": 3,
+    "points": 13
   },
   {
     "position": 7,
-    "teamId": 57,
-    "played": 5,
-    "won": 3,
-    "drawn": 2,
-    "lost": 0,
-    "gf": 9,
-    "ga": 4,
-    "gd": 5,
-    "points": 11
+    "teamId": 64,
+    "played": 6,
+    "won": 4,
+    "drawn": 0,
+    "lost": 2,
+    "gf": 18,
+    "ga": 12,
+    "gd": 6,
+    "points": 12
   },
   {
     "position": 8,
@@ -97,6 +97,18 @@
   },
   {
     "position": 9,
+    "teamId": 57,
+    "played": 6,
+    "won": 3,
+    "drawn": 2,
+    "lost": 1,
+    "gf": 11,
+    "ga": 8,
+    "gd": 3,
+    "points": 11
+  },
+  {
+    "position": 10,
     "teamId": 58,
     "played": 6,
     "won": 3,
@@ -108,7 +120,7 @@
     "points": 10
   },
   {
-    "position": 10,
+    "position": 11,
     "teamId": 65,
     "played": 6,
     "won": 3,
@@ -117,18 +129,6 @@
     "gf": 15,
     "ga": 11,
     "gd": 4,
-    "points": 10
-  },
-  {
-    "position": 11,
-    "teamId": 4,
-    "played": 5,
-    "won": 3,
-    "drawn": 1,
-    "lost": 1,
-    "gf": 8,
-    "ga": 6,
-    "gd": 2,
     "points": 10
   },
   {
@@ -146,17 +146,29 @@
   {
     "position": 13,
     "teamId": 108,
-    "played": 5,
+    "played": 6,
     "won": 3,
     "drawn": 0,
-    "lost": 2,
-    "gf": 10,
-    "ga": 6,
-    "gd": 4,
+    "lost": 3,
+    "gf": 11,
+    "ga": 8,
+    "gd": 3,
     "points": 9
   },
   {
     "position": 14,
+    "teamId": 503,
+    "played": 6,
+    "won": 3,
+    "drawn": 0,
+    "lost": 3,
+    "gf": 9,
+    "ga": 8,
+    "gd": 1,
+    "points": 9
+  },
+  {
+    "position": 15,
     "teamId": 851,
     "played": 6,
     "won": 3,
@@ -168,7 +180,7 @@
     "points": 9
   },
   {
-    "position": 15,
+    "position": 16,
     "teamId": 94,
     "played": 6,
     "won": 3,
@@ -180,7 +192,19 @@
     "points": 9
   },
   {
-    "position": 16,
+    "position": 17,
+    "teamId": 613,
+    "played": 6,
+    "won": 2,
+    "drawn": 3,
+    "lost": 1,
+    "gf": 9,
+    "ga": 13,
+    "gd": -4,
+    "points": 9
+  },
+  {
+    "position": 18,
     "teamId": 5,
     "played": 6,
     "won": 2,
@@ -192,7 +216,19 @@
     "points": 8
   },
   {
-    "position": 17,
+    "position": 19,
+    "teamId": 78,
+    "played": 6,
+    "won": 2,
+    "drawn": 2,
+    "lost": 2,
+    "gf": 7,
+    "ga": 6,
+    "gd": 1,
+    "points": 8
+  },
+  {
+    "position": 20,
     "teamId": 66,
     "played": 6,
     "won": 2,
@@ -204,43 +240,43 @@
     "points": 8
   },
   {
-    "position": 18,
-    "teamId": 613,
-    "played": 5,
-    "won": 2,
-    "drawn": 2,
-    "lost": 1,
-    "gf": 7,
-    "ga": 11,
-    "gd": -4,
-    "points": 8
-  },
-  {
-    "position": 19,
-    "teamId": 10,
-    "played": 5,
-    "won": 2,
-    "drawn": 1,
-    "lost": 2,
-    "gf": 7,
-    "ga": 6,
-    "gd": 1,
-    "points": 7
-  },
-  {
-    "position": 20,
-    "teamId": 78,
-    "played": 5,
-    "won": 2,
-    "drawn": 1,
-    "lost": 2,
-    "gf": 6,
-    "ga": 5,
-    "gd": 1,
-    "points": 7
-  },
-  {
     "position": 21,
+    "teamId": 1887,
+    "played": 6,
+    "won": 2,
+    "drawn": 1,
+    "lost": 3,
+    "gf": 7,
+    "ga": 5,
+    "gd": 2,
+    "points": 7
+  },
+  {
+    "position": 22,
+    "teamId": 2016,
+    "played": 6,
+    "won": 2,
+    "drawn": 1,
+    "lost": 3,
+    "gf": 12,
+    "ga": 12,
+    "gd": 0,
+    "points": 7
+  },
+  {
+    "position": 23,
+    "teamId": 10,
+    "played": 6,
+    "won": 2,
+    "drawn": 1,
+    "lost": 3,
+    "gf": 7,
+    "ga": 7,
+    "gd": 0,
+    "points": 7
+  },
+  {
+    "position": 24,
     "teamId": 5720,
     "played": 6,
     "won": 2,
@@ -252,7 +288,7 @@
     "points": 7
   },
   {
-    "position": 22,
+    "position": 25,
     "teamId": 113,
     "played": 6,
     "won": 2,
@@ -264,7 +300,7 @@
     "points": 7
   },
   {
-    "position": 23,
+    "position": 26,
     "teamId": 721,
     "played": 6,
     "won": 2,
@@ -276,19 +312,31 @@
     "points": 7
   },
   {
-    "position": 24,
-    "teamId": 5721,
-    "played": 5,
+    "position": 27,
+    "teamId": 521,
+    "played": 6,
     "won": 2,
     "drawn": 1,
-    "lost": 2,
-    "gf": 5,
-    "ga": 9,
+    "lost": 3,
+    "gf": 7,
+    "ga": 11,
     "gd": -4,
     "points": 7
   },
   {
-    "position": 25,
+    "position": 28,
+    "teamId": 5721,
+    "played": 6,
+    "won": 2,
+    "drawn": 1,
+    "lost": 3,
+    "gf": 5,
+    "ga": 13,
+    "gd": -8,
+    "points": 7
+  },
+  {
+    "position": 29,
     "teamId": 100,
     "played": 6,
     "won": 1,
@@ -300,43 +348,31 @@
     "points": 6
   },
   {
-    "position": 26,
-    "teamId": 2016,
-    "played": 5,
+    "position": 30,
+    "teamId": 546,
+    "played": 6,
     "won": 2,
     "drawn": 0,
-    "lost": 3,
-    "gf": 10,
-    "ga": 10,
-    "gd": 0,
+    "lost": 4,
+    "gf": 9,
+    "ga": 19,
+    "gd": -10,
     "points": 6
   },
   {
-    "position": 27,
-    "teamId": 503,
-    "played": 5,
-    "won": 2,
-    "drawn": 0,
-    "lost": 3,
-    "gf": 7,
-    "ga": 7,
-    "gd": 0,
-    "points": 6
-  },
-  {
-    "position": 28,
-    "teamId": 1887,
-    "played": 5,
+    "position": 31,
+    "teamId": 674,
+    "played": 6,
     "won": 1,
-    "drawn": 1,
+    "drawn": 2,
     "lost": 3,
-    "gf": 4,
-    "ga": 5,
-    "gd": -1,
-    "points": 4
+    "gf": 5,
+    "ga": 10,
+    "gd": -5,
+    "points": 5
   },
   {
-    "position": 29,
+    "position": 32,
     "teamId": 930,
     "played": 6,
     "won": 1,
@@ -348,31 +384,7 @@
     "points": 4
   },
   {
-    "position": 30,
-    "teamId": 521,
-    "played": 5,
-    "won": 1,
-    "drawn": 1,
-    "lost": 3,
-    "gf": 6,
-    "ga": 11,
-    "gd": -5,
-    "points": 4
-  },
-  {
-    "position": 31,
-    "teamId": 674,
-    "played": 5,
-    "won": 1,
-    "drawn": 1,
-    "lost": 3,
-    "gf": 4,
-    "ga": 9,
-    "gd": -5,
-    "points": 4
-  },
-  {
-    "position": 32,
+    "position": 33,
     "teamId": 1899,
     "played": 6,
     "won": 1,
@@ -384,7 +396,7 @@
     "points": 4
   },
   {
-    "position": 33,
+    "position": 34,
     "teamId": 675,
     "played": 6,
     "won": 1,
@@ -396,7 +408,7 @@
     "points": 3
   },
   {
-    "position": 34,
+    "position": 35,
     "teamId": 10233,
     "played": 6,
     "won": 1,
@@ -408,27 +420,15 @@
     "points": 3
   },
   {
-    "position": 35,
-    "teamId": 546,
-    "played": 5,
-    "won": 1,
-    "drawn": 0,
-    "lost": 4,
-    "gf": 5,
-    "ga": 19,
-    "gd": -14,
-    "points": 3
-  },
-  {
     "position": 36,
     "teamId": 7509,
-    "played": 5,
+    "played": 6,
     "won": 0,
     "drawn": 0,
-    "lost": 5,
+    "lost": 6,
     "gf": 1,
-    "ga": 19,
-    "gd": -18,
+    "ga": 22,
+    "gd": -21,
     "points": 0
   }
 ]

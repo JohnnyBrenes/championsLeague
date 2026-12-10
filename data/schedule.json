@@ -1492,11 +1492,11 @@
     "home": 90,
     "away": 7397,
     "score": {
-      "home": null,
-      "away": null
+      "home": 0,
+      "away": 0
     },
     "winner": null,
-    "status": "scheduled",
+    "status": "finished",
     "matchday": 6
   },
   {
@@ -1507,11 +1507,11 @@
     "home": 7509,
     "away": 1887,
     "score": {
-      "home": null,
-      "away": null
+      "home": 0,
+      "away": 3
     },
-    "winner": null,
-    "status": "scheduled",
+    "winner": "away",
+    "status": "finished",
     "matchday": 6
   },
   {
@@ -1522,11 +1522,11 @@
     "home": 57,
     "away": 86,
     "score": {
-      "home": null,
-      "away": null
+      "home": 2,
+      "away": 4
     },
-    "winner": null,
-    "status": "scheduled",
+    "winner": "away",
+    "status": "finished",
     "matchday": 6
   },
   {
@@ -1537,11 +1537,11 @@
     "home": 4,
     "away": 108,
     "score": {
-      "home": null,
-      "away": null
+      "home": 2,
+      "away": 1
     },
-    "winner": null,
-    "status": "scheduled",
+    "winner": "home",
+    "status": "finished",
     "matchday": 6
   },
   {
@@ -1552,11 +1552,11 @@
     "home": 674,
     "away": 78,
     "score": {
-      "home": null,
-      "away": null
+      "home": 1,
+      "away": 1
     },
     "winner": null,
-    "status": "scheduled",
+    "status": "finished",
     "matchday": 6
   },
   {
@@ -1567,11 +1567,11 @@
     "home": 64,
     "away": 503,
     "score": {
-      "home": null,
-      "away": null
+      "home": 1,
+      "away": 2
     },
-    "winner": null,
-    "status": "scheduled",
+    "winner": "away",
+    "status": "finished",
     "matchday": 6
   },
   {
@@ -1582,11 +1582,11 @@
     "home": 546,
     "away": 5721,
     "score": {
-      "home": null,
-      "away": null
+      "home": 4,
+      "away": 0
     },
-    "winner": null,
-    "status": "scheduled",
+    "winner": "home",
+    "status": "finished",
     "matchday": 6
   },
   {
@@ -1597,11 +1597,11 @@
     "home": 2016,
     "away": 613,
     "score": {
-      "home": null,
-      "away": null
+      "home": 2,
+      "away": 2
     },
     "winner": null,
-    "status": "scheduled",
+    "status": "finished",
     "matchday": 6
   },
   {
@@ -1612,11 +1612,11 @@
     "home": 10,
     "away": 521,
     "score": {
-      "home": null,
-      "away": null
+      "home": 0,
+      "away": 1
     },
-    "winner": null,
-    "status": "scheduled",
+    "winner": "away",
+    "status": "finished",
     "matchday": 6
   },
   {
